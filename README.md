@@ -20,6 +20,12 @@ The current 2.3 flow uses uploaded originals; required references must also be a
 
 The 15-minute limit is an execution budget, **not a promise to finish or correctly answer every paper question**. Recent recorded successes involved known papers, prior checked material and targeted fixes. Blind acceptance on unseen papers and independent human evaluation remain incomplete.
 
+## Latest software checks — December 5, 2026
+
+After the original local test inputs were restored, **all 331 checks across the 22 affected test files passed, with zero failures and zero skips**. This includes all **189 previously skipped checks**. These figures describe the affected-file rerun, not a new full-suite result.
+
+The archives remain local and are not uploaded to GitHub. A source-only application checkout can still skip checks when those inputs are absent. These software regression results do not establish CoreLM quality acceptance or completion of human beta acceptance.
+
 ## Research and availability
 
 CoreLM remains a research initiative. The historical 396-example training run did not pass quality acceptance; the v1.4 member kit updates tools, not model quality. No CoreLM model has been released or deployed.
