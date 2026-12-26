@@ -20,7 +20,15 @@ The current 2.3 flow uses uploaded originals; required references must also be a
 
 The 15-minute limit is an execution budget, **not a promise to finish or correctly answer every paper question**. Recent recorded successes involved known papers, prior checked material and targeted fixes. Blind acceptance on unseen papers and independent human evaluation remain incomplete.
 
-## Latest software checks — December 5, 2026
+## Research preview — December 26, 2026
+
+**These experiments are offline only.** In targeted simulations, a prototype selected which parts of a figure to enlarge within a budget and verified the source before citing an earlier reading. Both mechanisms passed those simulations. The prototype failed **all nine original acceptance checks (0/9 passed)**. Trials with real data and deployment have not been approved.
+
+A separate prototype tested how to keep research guidance distinct from evidence in a paper. It has not been connected to the application, and no records were added to the live knowledge base.
+
+The draft evaluation plan calls for separate approval of internal research evaluation and independent blind testing. Neither has been approved or started.
+
+## Archive recheck — December 5, 2026
 
 After the original local test inputs were restored, **all 331 checks across the 22 affected test files passed, with zero failures and zero skips**. This includes all **189 previously skipped checks**. These figures describe the affected-file rerun, not a new full-suite result.
 
